@@ -6,7 +6,7 @@ Une application simple de gestion de tâches réalisée en HTML, CSS et JavaScri
 
 ## 📸 Capture d'écran
 
-![Aperçu de la To Do List](assets/todo-list.png) 
+![Aperçu de la To Do List](assets/todo-list.PNG) 
 
 
 ---

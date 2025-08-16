@@ -1,0 +1,38 @@
+.cards{
+
+
+    background-color: rgb(220, 235, 201);
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    margin:auto;
+    text-align: center;
+
+}
+
+
+body{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 70vh;
+
+}
+
+ul{
+    list-style: none;
+}
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+li {
+  text-align: center;
+  background-color: rgb(131, 219, 188);
+  padding: 13px 13px;
+  margin :5px 5px;
+  border-radius: 20px;}
+ 
+
+  
